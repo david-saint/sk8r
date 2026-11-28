@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local reference media & verification harness (never commit)
+References/
+verify/
+
+# Python / Blender temp artifacts
+__pycache__/
+*.pyc
+*.blend1
+
+# OS & logs
+.DS_Store
+*.log
